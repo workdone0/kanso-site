@@ -1,0 +1,47 @@
+# Kanso
+
+> Finally, a Mac cleaner that actually feels like it belongs on macOS. Meet Kanso, a small native Swift app for macOS 14 or later, on Apple silicon and Intel. It clears the hidden junk apps leave behind, uninstalls apps with everything they saved, shows what takes up space, and keeps an eye on the Mac's health from the menu bar. You pay once; there is no subscription.
+
+Kanso is made by an independent developer. Files never leave the Mac: Kanso goes online only to check its key, to update itself, to send optional crash reports if Kanso quits unexpectedly (which can be turned off in Settings › General), and to send feedback if the person writes some. It is notarized by Apple.
+
+## What it does
+
+- **Clean:** finds caches, logs, old installers and the leftovers of apps deleted long ago, says in plain words what each item is, and clears them in one click. Only things apps can make again, and what deleted apps left behind, are ticked for you. Your own files (old downloads, projects) are shown but never ticked. Photos, mail, passwords, local virtual machines (OrbStack, UTM, Docker volumes), databases, wallets, and Xcode Archives are off limits. Cleaning is permanent, which is why every item is shown first and re-checked right before deletion (open files, running apps, symlinks, inode identity, and git-tracked files).
+- **For developers:** also clears Xcode DerivedData (per subfolder so active indexes don't block Build folders), simulators, Docker and Podman build caches and unused images, package manager caches (Homebrew, npm, pnpm, Yarn, Bun, pip, uv, Cargo, Go, Gradle, Maven, SwiftPM), and finished git worktrees and scratch files from AI coding agents (Claude Code, Codex, Cursor, OpenCode, Antigravity, Windsurf, Zed).
+- **Your Files:** your folders side by side in columns, biggest first, with Quick Look. Collect files from anywhere and move them to the Trash together; Undo puts them back.
+- **Apps:** uninstalls an app together with everything it saved around the Mac, or resets an app's data. Removed apps go to the Trash, so they can be put back.
+- **Monitor:** which app keeps the Mac busy, memory, battery health and how long the drive has left, also in the menu bar. Copy the Mac's specs in one click.
+- **Cloth Mode:** turns the screens black and switches off the keyboard and trackpad so you can wipe the Mac down. Music and background work keep going. Hold both Shift keys to stop; it ends by itself after 3 minutes.
+
+## Price
+
+- The usual price is $9.99 (₹899 in India), paid once, for 2 Macs, with every update.
+- At launch, the first 100 people get a free key. After that, there is a 7-day free trial, with no email or card needed.
+- Full refund within 14 days, no reason needed.
+- A key works on up to 2 Macs and stays with the first 2 Macs it is used on. If either Mac is erased, the same key works on it again.
+
+## Kanso, Mole or CleanMyMac
+
+All three clear caches, logs and leftovers, delete apps with what they saved, show which files take up space, and monitor the Mac. As listed on each maker's own website in December 2026:
+
+- **Kanso:** $9.99 once, for 2 Macs. 14-day money back. Includes both Light and Dark mode with an in-app toggle.
+- **Mole:** $19 once, for 2 Macs. 14-day money back. Dark mode only. Also has a free version for Terminal.
+- **CleanMyMac:** $39.95 a year, or $119.95 once, for 1 Mac. 30-day money back. Follows macOS system appearance (no in-app theme toggle). Also looks for malware, which Kanso does not.
+
+CleanMyMac is a trademark of MacPaw. Kanso isn't connected to MacPaw or Mole.
+
+## Links
+
+- [Website](https://www.trykansoapp.com/): what Kanso does, the comparison, price and questions
+- [Compare Kanso](https://www.trykansoapp.com/compare/): side-by-side comparisons with CleanMyMac, Mole, OnyX, Pearcleaner and DaisyDisk
+  - [Kanso vs CleanMyMac](https://www.trykansoapp.com/compare/cleanmymac/)
+  - [Kanso vs Mole](https://www.trykansoapp.com/compare/mole/)
+  - [Kanso vs OnyX](https://www.trykansoapp.com/compare/onyx/)
+  - [Kanso vs Pearcleaner](https://www.trykansoapp.com/compare/pearcleaner/)
+  - [Kanso vs DaisyDisk](https://www.trykansoapp.com/compare/daisydisk/)
+- [Download Kanso](https://download.trykansoapp.com/kanso.dmg): the latest version, as a disk image
+- [Refunds](https://www.trykansoapp.com/refunds/)
+- [Privacy](https://www.trykansoapp.com/privacy/)
+- [Terms](https://www.trykansoapp.com/terms/)
+- [The maker on X](https://x.com/shubhamqty)
+- Contact: hello@trykansoapp.com
