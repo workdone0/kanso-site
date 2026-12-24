@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Kanso</title>
+    <item>
+      <title>Kanso 1.7.5</title>
+      <pubDate>Thu, 24 Dec 2026 08:15:16 GMT</pubDate>
+      <sparkle:version>184</sparkle:version>
+      <sparkle:shortVersionString>1.7.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Fixed app icon sizing on macOS Sonoma/Sequoia and added Light, Dark, and Tinted icons for macOS 26+
+Protected macOS system apps are now hidden by default in Apps (toggle "System apps" to show them)
+Fixed switching from Light back to System theme staying in Light mode
+Fixed closed apps getting stuck under "Waiting on open apps" when background helpers linger
+You can now reach me directly on X (@shubhamqty) from Send Feedback and About
+Merry Christmas &amp; Happy Holidays from Kanso!</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.7.5.dmg" type="application/octet-stream" length="18301609" sparkle:edSignature="AN2Sv5AVm/GDVPDxzq2MfsYiGX2ciDB9iBQXODg/KzAa3D5MyJFKUFcWBETouHS06liFB1xmI4enXU/W2hKwBA==" />
+    </item>
+    <item>
+      <title>Kanso 1.7.4</title>
+      <pubDate>Sun, 20 Dec 2026 12:24:55 GMT</pubDate>
+      <sparkle:version>177</sparkle:version>
+      <sparkle:shortVersionString>1.7.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Added a System option to the sidebar theme toggle (System, Light, and Dark) so Kanso can follow macOS appearance automatically
+Small UI and reliability improvements across the menu bar and licence screen</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.7.4.dmg" type="application/octet-stream" length="16834728" sparkle:edSignature="ZH+iQ/SYDCIHxqaFbFTMXQROi5cFQ4tvcXgRed3plOnbU98R0pFivcZDnH0XjrMkeZDDIbKOxX93mqnI0oRUBA==" />
+    </item>
+    <item>
+      <title>Kanso 1.7.3</title>
+      <pubDate>Fri, 18 Dec 2026 16:21:27 GMT</pubDate>
+      <sparkle:version>169</sparkle:version>
+      <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Much lower battery and CPU use in Monitor: thermal sensors and AppleSMC now reuse persistent connections, fanless Macs skip fan checks, and heavy probes (apps, sensors, battery) sample every 6 seconds instead of every 2
+Monitor now pauses live sampling automatically whenever Kanso's window is hidden behind other apps or minimized
+Port scanning runs on a single thread and only polls live while the Ports tab is open
+Smoother scrolling in Monitor's Apps list: cached app icons, precomputed quit permissions, lazy child process rows, and no unnecessary 2-second table redraws
+More accurate battery drain estimates on idle Macs by discounting fixed screen and system baseline power</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.7.3.dmg" type="application/octet-stream" length="16802472" sparkle:edSignature="/GGyEa840KWIBbXRHI5rp44Y5qjPSNFcb5rRzucTFNuF06t2iGWbHgq501IIsg3ociuSb2G8kDyW1EAzl76xDg==" />
+    </item>
+    <item>
+      <title>Kanso 1.7.2</title>
+      <pubDate>Fri, 18 Dec 2026 08:07:48 GMT</pubDate>
+      <sparkle:version>166</sparkle:version>
+      <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Xcode DerivedData is no longer skipped when Xcode is closed and only background build or indexing helpers are lingering
+Xcode DerivedData is cleaned per subfolder, so an open index file in another editor no longer blocks clearing Build outputs
+Faster, more reliable scanning of Electron and Chromium app caches in Application Support, including WebStorage and extension caches
+Open Electron apps whose caches are held back now appear under Waiting so you can quit them right from Kanso
+Files now labels Spotlight indexes and OrbStack disks in plain English</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.7.2.dmg" type="application/octet-stream" length="16786600" sparkle:edSignature="UM9J2mmVyJSTSkaiE8PvWug5//jcxAFN28zAhLe+P4psV83LFrOPSOgH9V6jdhoGF+yYDL5uV/HTAxdPlhtRCw==" />
+    </item>
+    <item>
+      <title>Kanso 1.7.1</title>
+      <pubDate>Fri, 18 Dec 2026 04:27:25 GMT</pubDate>
+      <sparkle:version>162</sparkle:version>
+      <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Fixed a crash that could happen when installing, updating, or removing apps while Kanso was watching Applications for leftover files</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.7.1.dmg" type="application/octet-stream" length="16742568" sparkle:edSignature="BcG29dv1LzfPMB2SYtqpdr6V2v5V8zpL6Ei5CVYQafjOI5TwuQ9vEF91oN5t/+7Io6gHbrawOlEXW5kmN1kVDw==" />
+    </item>
+    <item>
+      <title>Kanso 1.7.0</title>
+      <pubDate>Thu, 17 Dec 2026 19:31:32 GMT</pubDate>
+      <sparkle:version>158</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Dark Mode: switch between warm paper Light Mode and charcoal sumi Dark Mode from the sidebar toggle — across every window, sheet, popover, and the menu bar drawer
+Redesigned Your Files columns with cleaner size meters and sharper contrast in both light and dark mode
+One key now covers up to 2 Macs, for good
+Polished the menu bar popover header and licence ticket screen, with quick links to trykansoapp.com
+Extra privacy hardening for optional crash reports: your Mac's computer name is never sent</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.7.0.dmg" type="application/octet-stream" length="16741545" sparkle:edSignature="ynBTHRJIuuZdq3Z/NFbCONqRYcgDMoqvLxCLo1F8zwgSTyDphWdLRuKfXtA9XV7v/XUrTUw7VUZaVq9/umWSAw==" />
+    </item>
+    <item>
+      <title>Kanso 1.6.9</title>
+      <pubDate>Thu, 17 Dec 2026 16:00:51 GMT</pubDate>
+      <sparkle:version>154</sparkle:version>
+      <sparkle:shortVersionString>1.6.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Added optional crash reporting (via Sentry) so we can diagnose and fix unexpected crashes faster — reports never include your files or how you use Kanso
+Added a Privacy section in Settings › General where you can turn crash reporting off at any time</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.6.9.dmg" type="application/octet-stream" length="16554665" sparkle:edSignature="Ni6hyJY9XT/3H2RtxhSUQA2bjLlcCwYtODBf4fEDFHqSmu7UWF+VTstbrWmzNTJGHhjfUGYO0vlvWaiWZzySDQ==" />
+    </item>
+    <item>
+      <title>Kanso 1.6.8</title>
+      <pubDate>Tue, 15 Dec 2026 20:51:14 GMT</pubDate>
+      <sparkle:version>142</sparkle:version>
+      <sparkle:shortVersionString>1.6.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Fixed the menu bar popover sizing so all 5 tabs (Overview, Apps, Network, Power, Health) share one consistent height with no top gap or clipped cards</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.6.8.dmg" type="application/octet-stream" length="13907112" sparkle:edSignature="OFua93qVWsFnNy2Y3pUUDlr9Wsn3BwKy97gNq3aoxL/YZX7JLerIB9961G8qpyEMuoZXFs5XTlzQ/dDFOteBDA==" />
+    </item>
+    <item>
+      <title>Kanso 1.6.7</title>
+      <pubDate>Tue, 15 Dec 2026 19:58:39 GMT</pubDate>
+      <sparkle:version>140</sparkle:version>
+      <sparkle:shortVersionString>1.6.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Expanded Health into a fastfetch-style System Overview with Copy Specs, GPU &amp; display details, NVMe power cycles/unsafe shutdowns, Gatekeeper, Firewall, and plain-English hover tooltips
+Added a Health tab to the menu bar popover with quick-action findings, specs summary, and system protections
+Fixed Cloth Mode exit detection under macOS Secure Input, multi-screen focus fallback, and added lighter copywriting
+Improved History reliability and layout: chronological sorting, 500-record enforcement, full-height chart hover targets, and complete item inspection
+Compacted the Monitor summary layout and refined app-wide macOS 14+ compatibility, Settings, Onboarding, and background watcher safety checks</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.6.7.dmg" type="application/octet-stream" length="13885608" sparkle:edSignature="PeKny47RQen7Us+piwHDJH8CHLJqW+S3WRoIv+7E1fNivbt8D5Ymk18PsB/FWDfO8V0IRecTnYerBRnIxCYMCw==" />
+    </item>
+    <item>
+      <title>Kanso 1.6.6</title>
+      <pubDate>Tue, 15 Dec 2026 18:33:30 GMT</pubDate>
+      <sparkle:version>138</sparkle:version>
+      <sparkle:shortVersionString>1.6.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Rebuilt the menu bar popover with 4 compact tabs (Overview, Apps, Network &amp; Ports, Power/Sensors) matching the Monitor screen
+Added Apple Silicon Performance/Efficiency core split, load averages, GPU memory, per-fan speeds, Intel SMC temperatures, VPN indicator, and mounted drives with Eject
+Clearer battery power readings with hover tooltips explaining battery draw, charging wattage, adapter power, and memory composition
+Added a CPU &amp; temperature menu bar readout and dynamic label width so values never clip
+Improved menu bar sleep/wake handling, instant popover warm-up, Login Items approval prompt, and quiet startup across Mac restarts</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.6.6.dmg" type="application/octet-stream" length="13492905" sparkle:edSignature="1NwJ0ATeg2QTUoVqpGeJWBov6cBZISZp/zXsHXjvMNLr/R4jVseF3GlUOzOVFEc+P8ItdSj0tYgSkhOus4YxAg==" />
+    </item>
+    <item>
+      <title>Kanso 1.6.5</title>
+      <pubDate>Tue, 15 Dec 2026 16:33:52 GMT</pubDate>
+      <sparkle:version>136</sparkle:version>
+      <sparkle:shortVersionString>1.6.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Your Files scans large folders much faster and stays accurate after cleaning Library caches or moving files to the Trash
+Applications now shows all apps including Apple and macOS system apps, with Uninstall safely disabled for protected apps
+Added app categories, category filtering, source (App Store, Homebrew, macOS, Direct), and architecture info
+Applications now caches the app list for 2 hours so reopening Kanso is instant, with a Reindex button to rescan anytime
+Safer Clear Data and Uninstall: preserves system preferences and LaunchAgents on reset, unloads LaunchAgents on uninstall, and handles background apps cleanly</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.6.5.dmg" type="application/octet-stream" length="12971176" sparkle:edSignature="Iwuyd9S6gndvBVm6ITZqKA94alwrxUmjn6OJFiaZ8NFYcoKunHvOoypq69cGm5n5TvJ6GMbNIRubHUDCG6H9Cg==" />
+    </item>
+    <item>
+      <title>Kanso 1.6.4</title>
+      <pubDate>Tue, 15 Dec 2026 15:33:13 GMT</pubDate>
+      <sparkle:version>131</sparkle:version>
+      <sparkle:shortVersionString>1.6.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Scan now waits until finished before showing how much can be cleaned
+Waiting apps only offer Quit for open apps that can actually be closed, and wait cleanly for helpers to exit
+Fast-rebuilding caches no longer reappear minutes after cleaning, and macOS and app cache rules are tighter and broader
+Faster scanning and cleaning across large cache and project trees
+Fixed Touch ID prompt button on Macs without Touch ID and clearer feedback when an approval prompt is cancelled</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.6.4.dmg" type="application/octet-stream" length="12747944" sparkle:edSignature="dUBg986vhMM2jcfxy1b1I57lounx00ydN2fUd1VoW42L8tEiGVJ2KTRLK2nQ/L6toorwPTNNIuuEgm3CJ0n/Bw==" />
+    </item>
+    <item>
+      <title>Kanso 1.6.3</title>
+      <pubDate>Tue, 15 Dec 2026 12:58:03 GMT</pubDate>
+      <sparkle:version>126</sparkle:version>
+      <sparkle:shortVersionString>1.6.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">No more unexpected password prompt from xcodebuild during scans or in the background
+Automatic updates now check on launch and every hour, and install cleanly when closing to the menu bar
+The Software Update window stays a compact fixed size with a scrollable list of changes
+Fixes and checks to keep Kanso running smoothly on macOS 14.0 and newer</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.6.3.dmg" type="application/octet-stream" length="12678072" sparkle:edSignature="lRrNqLvisMbOiybnfQeKUo1fotxxxsoVt/exBZi0dVLIWxv6Yl/kIC7HMtkOFCNjoi1AhHUMKaYrNKo8cXfvCA==" />
+    </item>
+    <item>
+      <title>Kanso 1.6.2</title>
+      <pubDate>Mon, 14 Dec 2026 18:56:50 GMT</pubDate>
+      <sparkle:version>120</sparkle:version>
+      <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Your Files, rebuilt: your folders side by side, biggest first, with details and Quick Look for anything you pick
+Stage files from anywhere, then move them to the Trash together. Undo puts them back
+One click copies where a file is
+Removing an app keeps files that other apps from the same maker still use
+Big cleans finish without a pause, and History opens at once
+Monitor: right-click an app, a part or a port to stop it, and Kanso tells you whether it worked
+Clearer words on every screen, and a Cloth Mode page that doesn't take itself too seriously
+Many small fixes</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.6.2.dmg" type="application/octet-stream" length="12686815" sparkle:edSignature="+i7kfwtZCfucX2GVIADmc1Pl3aDSCXlPghwfgcu0IVlUKn2nwm65VtQ3z8aJvm7jrdvWP/dS7d1ftNk9WVyHCw==" />
+    </item>
+    <item>
+      <title>Kanso 1.6.1</title>
+      <pubDate>Mon, 14 Dec 2026 15:35:45 GMT</pubDate>
+      <sparkle:version>118</sparkle:version>
+      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Cleaning, made better: finds more, sorts it clearly, and works faster
+Two simple parts: what's safe to clean is ticked for you, and what's yours is up to you
+Old files: shows downloads and big files you haven't opened in a month, so you can let them go
+Finds more caches: Apple's own apps, every Chromium app, Homebrew, bun, pip, Maven and many others
+Old AI models, simulators, device backups and test browsers are listed too, for you to decide
+Never removes a finished git worktree that still holds private files such as .env
+The numbers are more honest: files that share space count only for what you really get back
+Cleaning almost never asks for your password: only a leftover macOS installer or GarageBand's sounds need your OK
+"Scan again" is easier to spot</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.6.1.dmg" type="application/octet-stream" length="12661385" sparkle:edSignature="1Jg6Lkyk+H2eU1ECITbeQLx/SCLiKiTc00+NmZvTu2oXx1fdHgGF1j4nmH9LjGJoK3FNI2Hx9MW3Iu3N/lVnDw==" />
+    </item>
+    <item>
+      <title>Kanso 1.6.0</title>
+      <pubDate>Mon, 14 Dec 2026 10:30:28 GMT</pubDate>
+      <sparkle:version>116</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Fixed: on macOS Sonoma, closing Kanso could make it open and close over and over
+Cloth Mode: your screens go black and your keyboard switches off, so you can wipe your Mac without typing a word
+New icons all through Kanso</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.6.0.dmg" type="application/octet-stream" length="11972114" sparkle:edSignature="sbq4Is28ifDphO5e0IC9JL1RtUNep2/A6RvU013OG6XZOHuX4H1FwTlAcnG3g+ZCwomiHfD8m6ZpF1ex76cMAw==" />
+    </item>
+    <item>
+      <title>Kanso 1.5.0</title>
+      <pubDate>Sun, 13 Dec 2026 16:53:19 GMT</pubDate>
+      <sparkle:version>114</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Finds far more to clean, such as old VS Code and Cursor extensions, browser update leftovers and more macOS caches
+Xcode's build files and caches show up even when another app is using Xcode's tools
+Clears Claude's Cowork system files, often around 10 GB, while your sessions stay
+Lists data your editor keeps for folders you've deleted
+Shows how much each open app is holding back, with a button to quit it</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.5.0.dmg" type="application/octet-stream" length="11799760" sparkle:edSignature="69Jqo77+X5YntwveDT5+keJQHthvZPgXC+KEzJPHdj7nUmlX2Q2TnGQMhwN3jl0pqoAlVzToIbMxrq3N2MhKDQ==" />
+    </item>
+    <item>
+      <title>Kanso 1.4.1</title>
+      <pubDate>Sun, 13 Dec 2026 16:17:10 GMT</pubDate>
+      <sparkle:version>112</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Kanso opens on macOS 14.0 again</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.4.1.dmg" type="application/octet-stream" length="11700083" sparkle:edSignature="OOtor4aRr1v7KqOrqvOnj0/AdtpQdCVElnIZcPJg5A8jc4hECXKss3bRX70i89//hoRgz8C3IUttqwlVbYrZCQ==" />
+    </item>
+    <item>
+      <title>Kanso 1.4.0</title>
+      <pubDate>Sun, 13 Dec 2026 15:55:27 GMT</pubDate>
+      <sparkle:version>110</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Finds more to clean, including caches from your apps, Chrome and Teams
+Cleaning keeps virtual machines, databases, notes and wallets that removed apps left behind
+Old files are checked again just before cleaning, so ones you've used since stay
+Reminders about built-up clutter now arrive when Kanso is only in the menu bar
+Your Files and Apps refresh as soon as you turn on Full Disk Access
+Try Again, updates and opening at login are more dependable</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.4.0.dmg" type="application/octet-stream" length="11699974" sparkle:edSignature="X4qxfQwI9voi/C9N13fRp+k0JqajN9DFZrMtkPXwyY1EHsSjmYCHF3q53I7rXDqLMB3nqj84MKQaL7dSA9yqCQ==" />
+    </item>
+    <item>
+      <title>Kanso 1.3.2</title>
+      <pubDate>Sun, 13 Dec 2026 13:38:37 GMT</pubDate>
+      <sparkle:version>105</sparkle:version>
+      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Quit &amp; Reopen brings Kanso back after you turn on Full Disk Access
+Your key now shows in your browser right after checkout</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.3.2.dmg" type="application/octet-stream" length="11618031" sparkle:edSignature="eI0ERXnC+EaxVd453Gh03o+J0f/nVeLkwZlkQosxcISsjuyOgK56CXtA3c16xo5bFOLuNMFvmlfYzcadTiVSDQ==" />
+    </item>
+    <item>
+      <title>Kanso 1.3.1</title>
+      <pubDate>Sun, 13 Dec 2026 11:44:24 GMT</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">A simpler Send Feedback box</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.3.1.dmg" type="application/octet-stream" length="11612346" sparkle:edSignature="v64MDSjq6QeSm8Er2ggwMTxYGTx1AowcMjBijS24Wp4ynfqnYktO4aDPqHyXrRqhDDZGLaxh8VkT4jlrGD1+AQ==" />
+    </item>
+    <item>
+      <title>Kanso 1.3.0</title>
+      <pubDate>Sun, 13 Dec 2026 11:38:04 GMT</pubDate>
+      <sparkle:version>99</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Kanso is free for the first 100 people, and the app now takes you straight to your free key
+Tell us what you think, right from Kanso: Send Feedback is in the sidebar</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.3.0.dmg" type="application/octet-stream" length="11611529" sparkle:edSignature="05wrZa/cXnDt00SG8y8THAm2TBHpCADCP/V48zIRHQSIyaVra1IvSU8RBfe+xmoRAThYnnO5hQpWgE2+QNL9Bg==" />
+    </item>
+    <item>
+      <title>Kanso 1.2.1</title>
+      <pubDate>Sun, 13 Dec 2026 10:17:16 GMT</pubDate>
+      <sparkle:version>96</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Kanso tells you before each clean whether your Mac will ask for Touch ID, your password or nothing
+Touch ID is now easy to set up in the guide, and your Mac asks once for every clean that needs it
+One less permission: Full Disk Access is all Kanso needs to uninstall apps
+Notification settings open right on Kanso's page</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.2.1.dmg" type="application/octet-stream" length="11447966" sparkle:edSignature="cQTK8JEbMBrRoFu0rVzZOSnts82su4d3rt2BMcXeXT0fUzL/iCWZtOe/ZzckNNkfXd8PPNCRMd6Egmf/pj9MBQ==" />
+    </item>
+    <item>
+      <title>Kanso 1.2.0</title>
+      <pubDate>Sun, 13 Dec 2026 08:45:23 GMT</pubDate>
+      <sparkle:version>91</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">Kanso now keeps itself up to date
+Use a key to make Kanso yours, or try it free for 7 days
+Kanso leaves the Dock when you close its window and keep it in the menu bar</description>
+      <enclosure url="https://download.trykansoapp.com/kanso-1.2.0.dmg" type="application/octet-stream" length="11429669" sparkle:edSignature="z+DetsZw6fYxCMxFD/qntGHryk70UjKZ+Ao9VI9E/MxGswWbQz78inGHHq2phXSg5uAWmyv8GfLqVYSSmd99CA==" />
+    </item>
+  </channel>
+</rss>
